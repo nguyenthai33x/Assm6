@@ -1,0 +1,84 @@
+﻿@using Newtonsoft.Json
+@using Newtonsoft.Json.Linq
+@{
+    Layout = "_AdminLayout";
+}
+<style>
+    canvas {
+        width: 100% !important;
+        height: 600px !important;
+    }
+</style>
+@if (ViewBag.Data != null)
+{
+    var data = (JObject)ViewBag.Data;
+
+    <div class="card shadow-lg">
+        <div class="card-body text-center">
+            <h5 class="card-title text-warning">📉 Ngày Đạt Doanh Thu Thấp Nhất</h5>
+            <p>
+                <strong>🍽 Món Ăn:</strong> <span class="text-primary">@data["tenMon"]</span>
+                <strong>📅 Ngày:</strong> <span class="text-primary">@data["ngay"]</span>
+                <strong>💰 Doanh thu:</strong> <span class="text-success">💰 @data["tongDoanhThu"]</span>
+            </p>
+
+            <canvas id="lowestRevenueChart" class="mt-3"></canvas>
+        </div>
+    </div>
+}
+else
+{
+    <div class="alert alert-warning text-center mt-4">
+        <h5>⚠ Không có dữ liệu!</h5>
+        <p>Chưa có ngày nào đạt doanh thu thấp nhất.</p>
+    </div>
+}
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var rawData = @Html.Raw(JsonConvert.SerializeObject(ViewBag.Data ?? new { }));
+
+            console.log("Dữ liệu từ API:", rawData);
+            if (!rawData || !rawData.tenMon || !rawData.ngay || !rawData.tongDoanhThu) {
+                console.warn("Dữ liệu không hợp lệ, không thể hiển thị biểu đồ!");
+                return;
+            }
+
+            var labels = [rawData.ngay];
+            var values = [parseInt(rawData.tongDoanhThu.replace(/\D/g, ''), 10) || 0];
+
+            console.log("Labels:", labels);
+            console.log("Values:", values);
+
+            var canvasElement = document.getElementById("lowestRevenueChart");
+            if (!canvasElement) {
+                console.error("Không tìm thấy thẻ canvas!");
+                return;
+            }
+
+            var ctx = canvasElement.getContext('2d');
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        label: 'Doanh Thu (VNĐ)',
+                        data: values,
+                        backgroundColor: 'rgba(54, 162, 235, 0.5)',
+                        borderColor: 'rgba(54, 162, 235, 1)',
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    scales: {
+                        y: { beginAtZero: true }
+                    }
+                }
+            });
+        });
+    </script>
+}
+

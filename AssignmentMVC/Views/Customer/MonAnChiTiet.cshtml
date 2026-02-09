@@ -1,0 +1,30 @@
+﻿@model MonAn
+@{
+    ViewData["Title"] = "cs";
+}
+<h2>Danh Sách Món Ăn</h2>
+
+<form method="get" asp-action="MonAnChiTiet" asp-controller="Customer">
+    <input type="text" name="search" placeholder="Tìm kiếm món ăn..." class="form-control mb-2" />
+    <button type="submit" class="btn btn-primary">Tìm Kiếm</button>
+</form>
+
+<table class="table">
+    <tr>
+        <th>Tên món</th>
+        <td>@Model.TenMon</td>
+    </tr>
+    <tr>
+        <th>Giá</th>
+        <td>@Model.GiaMon VND</td>
+    </tr>
+    <tr>
+        <th>Loại món</th>
+        <td>@Model?.LoaiMon?.TenLoai</td>
+    </tr>
+    <tr>
+        <th>Ảnh</th>
+        <td><img src="@Model?.AnhMon" alt="@Model?.TenMon" width="150"></td>
+    </tr>
+</table>
+<a href="/Customer/MonAn">Quay lại</a>

@@ -1,0 +1,1318 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "images/31915728-5e0f-46f7-a31f-b5c47872af67.073v9qvp0d.png",
+      "AssetFile": "images/31915728-5e0f-46f7-a31f-b5c47872af67.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1246152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 12:27:21 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "073v9qvp0d"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk="
+        },
+        {
+          "Name": "label",
+          "Value": "images/31915728-5e0f-46f7-a31f-b5c47872af67.png"
+        }
+      ]
+    },
+    {
+      "Route": "images/31915728-5e0f-46f7-a31f-b5c47872af67.png",
+      "AssetFile": "images/31915728-5e0f-46f7-a31f-b5c47872af67.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1246152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 12:27:21 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk="
+        }
+      ]
+    },
+    {
+      "Route": "images/40c2ff12-61fd-41e8-95fc-ff4524e7bae6.jpg",
+      "AssetFile": "images/40c2ff12-61fd-41e8-95fc-ff4524e7bae6.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "253581"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:52:06 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc="
+        }
+      ]
+    },
+    {
+      "Route": "images/40c2ff12-61fd-41e8-95fc-ff4524e7bae6.xz3119eyhk.jpg",
+      "AssetFile": "images/40c2ff12-61fd-41e8-95fc-ff4524e7bae6.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "253581"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:52:06 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xz3119eyhk"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc="
+        },
+        {
+          "Name": "label",
+          "Value": "images/40c2ff12-61fd-41e8-95fc-ff4524e7bae6.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/4dbd7ecb-276f-40f9-8996-11b5446ae02b.073v9qvp0d.png",
+      "AssetFile": "images/4dbd7ecb-276f-40f9-8996-11b5446ae02b.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1246152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:39:44 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "073v9qvp0d"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk="
+        },
+        {
+          "Name": "label",
+          "Value": "images/4dbd7ecb-276f-40f9-8996-11b5446ae02b.png"
+        }
+      ]
+    },
+    {
+      "Route": "images/4dbd7ecb-276f-40f9-8996-11b5446ae02b.png",
+      "AssetFile": "images/4dbd7ecb-276f-40f9-8996-11b5446ae02b.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1246152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:39:44 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk="
+        }
+      ]
+    },
+    {
+      "Route": "images/5651d9ec-c845-4cca-986a-0f902d2c4010.073v9qvp0d.png",
+      "AssetFile": "images/5651d9ec-c845-4cca-986a-0f902d2c4010.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1246152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 12:20:44 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "073v9qvp0d"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk="
+        },
+        {
+          "Name": "label",
+          "Value": "images/5651d9ec-c845-4cca-986a-0f902d2c4010.png"
+        }
+      ]
+    },
+    {
+      "Route": "images/5651d9ec-c845-4cca-986a-0f902d2c4010.png",
+      "AssetFile": "images/5651d9ec-c845-4cca-986a-0f902d2c4010.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1246152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 12:20:44 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk="
+        }
+      ]
+    },
+    {
+      "Route": "images/6097cf7b-5e09-47c3-8ecc-1aae4b453c09.073v9qvp0d.png",
+      "AssetFile": "images/6097cf7b-5e09-47c3-8ecc-1aae4b453c09.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1246152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:41:56 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "073v9qvp0d"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk="
+        },
+        {
+          "Name": "label",
+          "Value": "images/6097cf7b-5e09-47c3-8ecc-1aae4b453c09.png"
+        }
+      ]
+    },
+    {
+      "Route": "images/6097cf7b-5e09-47c3-8ecc-1aae4b453c09.png",
+      "AssetFile": "images/6097cf7b-5e09-47c3-8ecc-1aae4b453c09.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1246152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:41:56 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk="
+        }
+      ]
+    },
+    {
+      "Route": "images/BanhCanh.jpg",
+      "AssetFile": "images/BanhCanh.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "253581"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:46:48 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc="
+        }
+      ]
+    },
+    {
+      "Route": "images/BanhCanh.xz3119eyhk.jpg",
+      "AssetFile": "images/BanhCanh.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "253581"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:46:48 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xz3119eyhk"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc="
+        },
+        {
+          "Name": "label",
+          "Value": "images/BanhCanh.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/BunBo.jpg",
+      "AssetFile": "images/BunBo.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "166127"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vOGmRwUOtvhQZsy0GqjLCGNl7f0eri/eVk5ZHn3gnY8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:47:01 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-vOGmRwUOtvhQZsy0GqjLCGNl7f0eri/eVk5ZHn3gnY8="
+        }
+      ]
+    },
+    {
+      "Route": "images/BunBo.oxw4y4bjtw.jpg",
+      "AssetFile": "images/BunBo.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "166127"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vOGmRwUOtvhQZsy0GqjLCGNl7f0eri/eVk5ZHn3gnY8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:47:01 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "oxw4y4bjtw"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-vOGmRwUOtvhQZsy0GqjLCGNl7f0eri/eVk5ZHn3gnY8="
+        },
+        {
+          "Name": "label",
+          "Value": "images/BunBo.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/PhoBo.bgxb4helh4.jpg",
+      "AssetFile": "images/PhoBo.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "69730"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GwaDEhdmTFAEJ3MPndZm4D2awMq2yYV8cgdgH+tA8/M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:47:28 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bgxb4helh4"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-GwaDEhdmTFAEJ3MPndZm4D2awMq2yYV8cgdgH+tA8/M="
+        },
+        {
+          "Name": "label",
+          "Value": "images/PhoBo.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/PhoBo.jpg",
+      "AssetFile": "images/PhoBo.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "69730"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GwaDEhdmTFAEJ3MPndZm4D2awMq2yYV8cgdgH+tA8/M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:47:28 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-GwaDEhdmTFAEJ3MPndZm4D2awMq2yYV8cgdgH+tA8/M="
+        }
+      ]
+    },
+    {
+      "Route": "images/Phobo.jfif",
+      "AssetFile": "images/Phobo.jfif",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10568"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/pjpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UOS1rXk+vBccb/HMrALICcoxN7JlOBgkwkq/vA+yRUw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:46:31 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-UOS1rXk+vBccb/HMrALICcoxN7JlOBgkwkq/vA+yRUw="
+        }
+      ]
+    },
+    {
+      "Route": "images/Phobo.s545oymc7p.jfif",
+      "AssetFile": "images/Phobo.jfif",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10568"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/pjpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UOS1rXk+vBccb/HMrALICcoxN7JlOBgkwkq/vA+yRUw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:46:31 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "s545oymc7p"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-UOS1rXk+vBccb/HMrALICcoxN7JlOBgkwkq/vA+yRUw="
+        },
+        {
+          "Name": "label",
+          "Value": "images/Phobo.jfif"
+        }
+      ]
+    },
+    {
+      "Route": "images/Xoi.6a0oeryrw2.jpg",
+      "AssetFile": "images/Xoi.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "212654"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ku5/DSW6dd+HL53TY21AjiOy4Q4/aVTAH7bB4iINCWw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:47:15 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6a0oeryrw2"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ku5/DSW6dd+HL53TY21AjiOy4Q4/aVTAH7bB4iINCWw="
+        },
+        {
+          "Name": "label",
+          "Value": "images/Xoi.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/Xoi.jpg",
+      "AssetFile": "images/Xoi.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "212654"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ku5/DSW6dd+HL53TY21AjiOy4Q4/aVTAH7bB4iINCWw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:47:15 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ku5/DSW6dd+HL53TY21AjiOy4Q4/aVTAH7bB4iINCWw="
+        }
+      ]
+    },
+    {
+      "Route": "images/c862b773-6fb2-451d-a4cf-c20cc44fccf5.jpg",
+      "AssetFile": "images/c862b773-6fb2-451d-a4cf-c20cc44fccf5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "253581"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 14:08:43 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc="
+        }
+      ]
+    },
+    {
+      "Route": "images/c862b773-6fb2-451d-a4cf-c20cc44fccf5.xz3119eyhk.jpg",
+      "AssetFile": "images/c862b773-6fb2-451d-a4cf-c20cc44fccf5.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "253581"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 14:08:43 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xz3119eyhk"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc="
+        },
+        {
+          "Name": "label",
+          "Value": "images/c862b773-6fb2-451d-a4cf-c20cc44fccf5.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/caa7e981-761d-4978-930a-3e1abceaa013.jpg",
+      "AssetFile": "images/caa7e981-761d-4978-930a-3e1abceaa013.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "253581"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:52:21 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc="
+        }
+      ]
+    },
+    {
+      "Route": "images/caa7e981-761d-4978-930a-3e1abceaa013.xz3119eyhk.jpg",
+      "AssetFile": "images/caa7e981-761d-4978-930a-3e1abceaa013.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "253581"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:52:21 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xz3119eyhk"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc="
+        },
+        {
+          "Name": "label",
+          "Value": "images/caa7e981-761d-4978-930a-3e1abceaa013.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/cd9bcafb-b5ff-493e-be78-4bd8c4eacd5f.073v9qvp0d.png",
+      "AssetFile": "images/cd9bcafb-b5ff-493e-be78-4bd8c4eacd5f.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1246152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 12:29:26 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "073v9qvp0d"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk="
+        },
+        {
+          "Name": "label",
+          "Value": "images/cd9bcafb-b5ff-493e-be78-4bd8c4eacd5f.png"
+        }
+      ]
+    },
+    {
+      "Route": "images/cd9bcafb-b5ff-493e-be78-4bd8c4eacd5f.png",
+      "AssetFile": "images/cd9bcafb-b5ff-493e-be78-4bd8c4eacd5f.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1246152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 12:29:26 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk="
+        }
+      ]
+    },
+    {
+      "Route": "images/cloudFiles/wYR4CF7ch/5651d9ec-c845-4cca-986a-0f902d2c4010.073v9qvp0d.png",
+      "AssetFile": "images/cloudFiles/wYR4CF7ch/5651d9ec-c845-4cca-986a-0f902d2c4010.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1246152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 12:26:36 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "073v9qvp0d"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk="
+        },
+        {
+          "Name": "label",
+          "Value": "images/cloudFiles/wYR4CF7ch/5651d9ec-c845-4cca-986a-0f902d2c4010.png"
+        }
+      ]
+    },
+    {
+      "Route": "images/cloudFiles/wYR4CF7ch/5651d9ec-c845-4cca-986a-0f902d2c4010.png",
+      "AssetFile": "images/cloudFiles/wYR4CF7ch/5651d9ec-c845-4cca-986a-0f902d2c4010.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1246152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 12:26:36 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk="
+        }
+      ]
+    },
+    {
+      "Route": "images/comga.073v9qvp0d.png",
+      "AssetFile": "images/comga.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1246152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 11:56:22 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "073v9qvp0d"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk="
+        },
+        {
+          "Name": "label",
+          "Value": "images/comga.png"
+        }
+      ]
+    },
+    {
+      "Route": "images/comga.png",
+      "AssetFile": "images/comga.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1246152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 11:56:22 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7KIMWIcZTLVvyb+mSKBKNNLfrZwYoyzO5UT9nomZMYk="
+        }
+      ]
+    },
+    {
+      "Route": "images/e96b7617-b7a7-40de-b3d9-a8d6bb3ae0ff.jpg",
+      "AssetFile": "images/e96b7617-b7a7-40de-b3d9-a8d6bb3ae0ff.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "253581"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:53:01 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc="
+        }
+      ]
+    },
+    {
+      "Route": "images/e96b7617-b7a7-40de-b3d9-a8d6bb3ae0ff.xz3119eyhk.jpg",
+      "AssetFile": "images/e96b7617-b7a7-40de-b3d9-a8d6bb3ae0ff.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "253581"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 02 Mar 2025 13:53:01 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xz3119eyhk"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fY+iueeYF7JeGaaHHBNbiG/FY8JXEz3Xx9HR4X78vHc="
+        },
+        {
+          "Name": "label",
+          "Value": "images/e96b7617-b7a7-40de-b3d9-a8d6bb3ae0ff.jpg"
+        }
+      ]
+    }
+  ]
+}

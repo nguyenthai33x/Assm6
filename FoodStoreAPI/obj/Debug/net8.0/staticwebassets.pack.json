@@ -1,0 +1,89 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\31915728-5e0f-46f7-a31f-b5c47872af67.png",
+      "PackagePath": "staticwebassets\\images\\31915728-5e0f-46f7-a31f-b5c47872af67.png"
+    },
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\40c2ff12-61fd-41e8-95fc-ff4524e7bae6.jpg",
+      "PackagePath": "staticwebassets\\images\\40c2ff12-61fd-41e8-95fc-ff4524e7bae6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\4dbd7ecb-276f-40f9-8996-11b5446ae02b.png",
+      "PackagePath": "staticwebassets\\images\\4dbd7ecb-276f-40f9-8996-11b5446ae02b.png"
+    },
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\5651d9ec-c845-4cca-986a-0f902d2c4010.png",
+      "PackagePath": "staticwebassets\\images\\5651d9ec-c845-4cca-986a-0f902d2c4010.png"
+    },
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\6097cf7b-5e09-47c3-8ecc-1aae4b453c09.png",
+      "PackagePath": "staticwebassets\\images\\6097cf7b-5e09-47c3-8ecc-1aae4b453c09.png"
+    },
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\BanhCanh.jpg",
+      "PackagePath": "staticwebassets\\images\\BanhCanh.jpg"
+    },
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\BunBo.jpg",
+      "PackagePath": "staticwebassets\\images\\BunBo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\PhoBo.jpg",
+      "PackagePath": "staticwebassets\\images\\PhoBo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\Phobo.jfif",
+      "PackagePath": "staticwebassets\\images\\Phobo.jfif"
+    },
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\Xoi.jpg",
+      "PackagePath": "staticwebassets\\images\\Xoi.jpg"
+    },
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\c862b773-6fb2-451d-a4cf-c20cc44fccf5.jpg",
+      "PackagePath": "staticwebassets\\images\\c862b773-6fb2-451d-a4cf-c20cc44fccf5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\caa7e981-761d-4978-930a-3e1abceaa013.jpg",
+      "PackagePath": "staticwebassets\\images\\caa7e981-761d-4978-930a-3e1abceaa013.jpg"
+    },
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\cd9bcafb-b5ff-493e-be78-4bd8c4eacd5f.png",
+      "PackagePath": "staticwebassets\\images\\cd9bcafb-b5ff-493e-be78-4bd8c4eacd5f.png"
+    },
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\cloudFiles\\wYR4CF7ch\\5651d9ec-c845-4cca-986a-0f902d2c4010.png",
+      "PackagePath": "staticwebassets\\images\\cloudFiles\\wYR4CF7ch\\5651d9ec-c845-4cca-986a-0f902d2c4010.png"
+    },
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\comga.png",
+      "PackagePath": "staticwebassets\\images\\comga.png"
+    },
+    {
+      "Id": "C:\\Users\\OS\\OneDrive\\Máy tính\\Assignment\\FoodStoreAPI\\wwwroot\\images\\e96b7617-b7a7-40de-b3d9-a8d6bb3ae0ff.jpg",
+      "PackagePath": "staticwebassets\\images\\e96b7617-b7a7-40de-b3d9-a8d6bb3ae0ff.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.FoodStoreAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.FoodStoreAPI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.FoodStoreAPI.props",
+      "PackagePath": "build\\FoodStoreAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.FoodStoreAPI.props",
+      "PackagePath": "buildMultiTargeting\\FoodStoreAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.FoodStoreAPI.props",
+      "PackagePath": "buildTransitive\\FoodStoreAPI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

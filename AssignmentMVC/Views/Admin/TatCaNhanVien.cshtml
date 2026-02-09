@@ -1,0 +1,79 @@
+﻿@model List<NguoiDungDTO>
+@{
+    ViewData["Title"] = "Danh Sách Người Dùng";
+    Layout = "_AdminLayout";
+}
+
+<div class="container mt-4">
+    <h2 class="text-center text-primary mb-4">📋 Danh Sách Người Dùng</h2>
+
+    @if (Model.Count > 0)
+    {
+        <div class="table-responsive">
+            <table class="table table-hover table-striped shadow-sm">
+                <thead class="table-dark">
+                    <tr class="text-center">
+                        <th>Id</th>
+                        <th>Họ Tên</th>
+                        <th>Email</th>
+                        <th>Ngày Sinh</th>
+                        <th>Mã Vai Trò</th>
+                        <th>Tên Vai Trò</th>
+                        <th>SĐT</th>
+                        <th>Giới Tính</th>
+                        <th>Trạng Thái</th>
+                        <th>Hành Động</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var user in Model)
+                    {
+                        <tr class="text-center align-middle">
+                            <td>@user.MaNguoiDung</td>
+                            <td>@user.HoTen</td>
+                            <td>@user.Email</td>
+                            <td>@user.NgaySinh.ToString("dd/MM/yyyy")</td>
+                            <td><span class="badge bg-secondary">@user.MaVaiTro</span></td>
+                            <td>@user.TenVaiTro</td>
+                            <td>@user.SDT</td>
+                            <td>
+                                @if (user.GioiTinh.ToLower() == "nam")
+                                {
+                                    <span class="text-primary fw-bold">👨 Nam</span>
+                                }
+                                else
+                                {
+                                    <span class="text-danger fw-bold">👩 Nữ</span>
+                                }
+                            </td>
+                            <td>
+                                @if (user.TrangThai)
+                                {
+                                    <span class="badge bg-success">✔ Hoạt động</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-danger">❌ Bị khóa</span>
+                                }
+                            </td>
+                            <td>
+                                <form asp-action="CapNhatTrangThai" method="post">
+                                    <input type="hidden" name="maNguoiDung" value="@user.MaNguoiDung" />
+                                    <button type="submit" class="btn btn-sm @(user.TrangThai ? "btn-danger" : "btn-success")">
+                                        @(user.TrangThai ? "Khoá" : "Mở Khoá")
+                                    </button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-warning text-center">
+            <h5>⚠ Không có dữ liệu người dùng.</h5>
+        </div>
+    }
+</div>

@@ -1,0 +1,68 @@
+﻿@model List<NguoiDungDTO>
+@{
+    ViewData["Title"] = "Danh Sách Nhân Viên Bán Hàng";
+    Layout = "_AdminLayout";
+}
+
+<div class="container mt-4">
+    <h2 class="text-center text-success mb-4">🛒 Danh Sách Nhân Viên Bán Hàng</h2>
+
+    @if (Model.Count > 0)
+    {
+        <div class="table-responsive">
+            <table class="table table-hover table-striped shadow-sm">
+                <thead class="table-dark">
+                    <tr class="text-center">
+                        <th>Họ Tên</th>
+                        <th>Email</th>
+                        <th>Ngày Sinh</th>
+                        <th>Mã Vai Trò</th>
+                        <th>Tên Vai Trò</th>
+                        <th>SĐT</th>
+                        <th>Giới Tính</th>
+                        <th>Trạng Thái</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var nv in Model)
+                    {
+                        <tr class="text-center align-middle">
+                            <td>@nv.HoTen</td>
+                            <td>@nv.Email</td>
+                            <td>@nv.NgaySinh.ToString("dd/MM/yyyy")</td>
+                            <td><span class="badge bg-secondary">@nv.MaVaiTro</span></td>
+                            <td>@nv.TenVaiTro</td>
+                            <td>@nv.SDT</td>
+                            <td>
+                                @if (nv.GioiTinh.ToLower() == "nam")
+                                {
+                                    <span class="text-primary fw-bold">👨 Nam</span>
+                                }
+                                else
+                                {
+                                    <span class="text-danger fw-bold">👩 Nữ</span>
+                                }
+                            </td>
+                            <td>
+                                @if (nv.TrangThai)
+                                {
+                                    <span class="badge bg-success">✔ Hoạt động</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-danger">❌ Bị khóa</span>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-warning text-center">
+            <h5>⚠ Không có dữ liệu nhân viên bán hàng.</h5>
+        </div>
+    }
+</div>

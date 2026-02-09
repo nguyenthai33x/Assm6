@@ -1,0 +1,80 @@
+﻿@model AssignmentMVC.MVCModels.RegisterModel
+@{
+    Layout = "_AdminLayout";
+}
+
+<div class="container-fluid">
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-10 col-lg-8">
+            <div class="card shadow-lg p-4">
+                <h4 class="text-center mb-3">Tạo tài khoản nhân viên</h4>
+
+                @if (ViewData["Register-staffSuccess"] != null)
+                {
+                    <div class="alert alert-success">
+                        @ViewData["Register-staffSuccess"]
+                    </div>
+                }
+
+                <form asp-action="RegisterStaff" method="post">
+                    @Html.AntiForgeryToken()
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input asp-for="Email" class="form-control" placeholder="Nhập email" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                        @Html.ValidationMessage("EmailError", new { @class = "text-danger" })
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Mật khẩu</label>
+                        <input asp-for="MatKhau" type="password" class="form-control" placeholder="Nhập mật khẩu" />
+                        <span asp-validation-for="MatKhau" class="text-danger"></span>
+                        @Html.ValidationMessage("PasswordError", new { @class = "text-danger" })
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Họ và Tên</label>
+                        <input asp-for="HoTen" class="form-control" placeholder="Nhập họ và tên" />
+                        <span asp-validation-for="HoTen" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Số điện thoại</label>
+                        <input asp-for="SDT" class="form-control" placeholder="Nhập số điện thoại" />
+                        <span asp-validation-for="SDT" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Ngày sinh</label>
+                        <input asp-for="NgaySinh" type="date" class="form-control" />
+                        <span asp-validation-for="NgaySinh" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Giới tính</label>
+                        <select asp-for="GioiTinh" class="form-select">
+                            <option value="Nam">Nam</option>
+                            <option value="Nữ">Nữ</option>
+                            <option value="Khác">Khác</option>
+                        </select>
+                        <span asp-validation-for="GioiTinh" class="text-danger"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Đăng ký</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (!ViewData.ModelState.IsValid)
+{
+    <div class="alert alert-danger mt-3">
+        @Html.ValidationMessage("EmailError", new { @class = "text-danger" })
+        @Html.ValidationMessage("UsernameError", new { @class = "text-danger" })
+        @Html.ValidationMessage("PasswordError", new { @class = "text-danger" })
+        @Html.ValidationMessage("GeneralError", new { @class = "text-danger" })
+        @Html.ValidationMessage("ServerError", new { @class = "text-danger" })
+    </div>
+}

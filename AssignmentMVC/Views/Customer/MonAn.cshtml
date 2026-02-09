@@ -1,0 +1,41 @@
+﻿@model List<AssignmentMVC.Models.MonAn>
+
+@{
+    ViewData["Title"] = "Danh Sách Món Ăn";
+}
+
+<h2>Danh Sách Món Ăn</h2>
+
+<form method="get" asp-action="MonAnChiTiet" asp-controller="Customer">
+    <input type="text" name="search" placeholder="Tìm kiếm món ăn..." class="form-control mb-2" />
+    <button type="submit" class="btn btn-primary">Tìm Kiếm</button>
+</form>
+
+<table class="table table-bordered mt-3">
+    <thead class="table-dark">
+        <tr>
+            <th>Tên Món</th>
+            <th>Giá</th>
+            <th>Loại Món</th>
+            <th>Ảnh</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var mon in Model)
+        {
+            <tr>
+                <td>@mon.TenMon</td>
+                <td>@mon.GiaMon VNĐ</td>
+                <td>@mon.LoaiMon.TenLoai</td>
+                <td>
+                    <img src="~/images/@mon.AnhMon" alt="@mon.TenMon" width="100"
+                         onerror="this.onerror=null; this.src='/images/default-image.jpg';">
+                </td>
+                <td>
+                    <a href="@Url.Action("ChiTietMonAn", "Customer", new { id = mon.MaMon })" class="btn btn-info">Xem Chi Tiết</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,110 @@
+﻿@using Newtonsoft.Json
+@using System.Text.RegularExpressions
+
+@{
+    ViewData["Title"] = "Tổng Doanh Thu Theo Món";
+    Layout = "_AdminLayout";
+
+    var data = ViewBag.Data as List<dynamic>;
+}
+
+@if (ViewBag.Data != null && data.Count > 0)
+{
+    <div class="card shadow-lg">
+        <div class="card-body text-center">
+            <h5 class="card-title text-success">📊 Tổng Doanh Thu Theo Món</h5>
+
+            <!-- Bảng hiển thị doanh thu -->
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover text-center">
+                    <thead class="table-primary">
+                        <tr>
+                            <th>Món ăn</th>
+                            <th>Doanh thu (VNĐ)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in data)
+                        {
+                            string tenMon = item.tenMon;
+                            string doanhThuChuoi = item.tongDoanhThu.ToString();
+                            int doanhThu = int.Parse(Regex.Replace(doanhThuChuoi, @"\D", ""));
+
+                            <tr>
+                                <td class="text-primary fw-bold">@tenMon</td>
+                                <td class="text-danger fw-bold">@doanhThu.ToString("N0") VNĐ</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            <canvas id="revenueChart"></canvas>
+        </div>
+    </div>
+}
+else
+{
+    <p class="text-danger text-center mt-4">Không có dữ liệu để hiển thị.</p>
+}
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var rawData = @Html.Raw(JsonConvert.SerializeObject(ViewBag.Data));
+
+            console.log("Dữ liệu từ API:", rawData); // Debug
+
+            if (Array.isArray(rawData) && rawData.length > 0) {
+                var labels = rawData.map(item => item.tenMon);
+                var values = rawData.map(item => parseInt(item.tongDoanhThu.replace(/\D/g, '')));
+
+                var ctx = document.getElementById('revenueChart');
+
+                if (ctx) {
+                    new Chart(ctx, {
+                        type: 'bar',
+                        data: {
+                            labels: labels,
+                            datasets: [{
+                                label: 'Tổng Doanh Thu (VNĐ)',
+                                data: values,
+                                backgroundColor: 'rgba(75, 192, 192, 0.5)',
+                                borderColor: 'rgba(75, 192, 192, 1)',
+                                borderWidth: 1
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            plugins: {
+                                tooltip: {
+                                    enabled: true,
+                                    callbacks: {
+                                        label: function (context) {
+                                            return context.raw.toLocaleString() + " VNĐ";
+                                        }
+                                    }
+                                },
+                                legend: {
+                                    position: 'top',
+                                    labels: {
+                                        font: { size: 14 },
+                                        color: '#333'
+                                    }
+                                }
+                            },
+                            scales: {
+                                y: { beginAtZero: true }
+                            }
+                        }
+                    });
+                } else {
+                    console.error("Không tìm thấy phần tử canvas với ID 'revenueChart'.");
+                }
+            } else {
+                console.error("Dữ liệu không hợp lệ hoặc rỗng:", rawData);
+            }
+        });
+    </script>
+}

@@ -1,0 +1,46 @@
+﻿@model AssignmentMVC.MVCModels.LoginModel
+@{
+    ViewData["Title"] = "Đăng nhập";
+}
+
+<h2>Đăng nhập</h2>
+
+<form asp-action="Login" method="post">
+    <div>
+        <label>Email</label>
+        <input asp-for="Email" class="form-control" value="adminAPI@gmail.com"/>
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+    <div>
+        <label>Mật khẩu</label>
+        <input asp-for="MatKhau" type="password" class="form-control" value="Admin@123"/>
+        <span asp-validation-for="MatKhau" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Đăng nhập</button>
+</form>
+@if (!ViewData.ModelState.IsValid)
+{
+    <div class="alert alert-danger">
+        @if (ViewData.ModelState.ContainsKey("LoginError"))
+        {
+            <p>@Html.ValidationMessage("LoginError")</p>
+        }
+        @if (ViewData.ModelState.ContainsKey("AccountLocked"))
+        {
+            <p>@Html.ValidationMessage("AccountLocked")</p>
+        }
+        @if (ViewData.ModelState.ContainsKey("AccountNotConfirmed"))
+        {
+            <p>@Html.ValidationMessage("AccountNotConfirmed")</p>
+        }
+        @if (ViewData.ModelState.ContainsKey("GeneralError"))
+        {
+            <p>@Html.ValidationMessage("GeneralError")</p>
+        }
+        @if (ViewData.ModelState.ContainsKey("ServerError"))
+        {
+            <p>@Html.ValidationMessage("ServerError")</p>
+        }
+    </div>
+}
+<a asp-action="Register" asp-controller="Account">Chưa có tài khoản? Đăng kí ngay!</a>

@@ -1,0 +1,23 @@
+﻿@{
+    ViewData["Title"] = "Tổng Doanh Thu";
+    Layout = "_AdminLayout";
+}
+
+<h2 class="text-center text-primary">@ViewData["Title"]</h2>
+
+<div class="d-flex justify-content-center mt-4">
+    <div class="card shadow-lg text-center" style="width: 300px;">
+        <div class="card-body">
+            @if (!string.IsNullOrEmpty(ViewBag.TongDoanhThu) && ViewBag.TongDoanhThu != "0 VND")
+            {
+                <h5 class="card-title text-success">💰 Tổng Doanh Thu</h5>
+                <p class="display-4 fw-bold text-success">@ViewBag.TongDoanhThu</p>
+            }
+            else
+            {
+                <h5 class="card-title text-danger">🚫 Chưa có doanh thu</h5>
+                <p class="text-muted">Không có dữ liệu doanh thu để hiển thị.</p>
+            }
+        </div>
+    </div>
+</div>

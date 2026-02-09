@@ -1,0 +1,453 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\apimodels\\nguoidungdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:apimodels\\nguoidungdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\dto\\capnhattrangthaidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:dto\\capnhattrangthaidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\dto\\monancreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:dto\\monancreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\models\\nguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:models\\nguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\apimodels\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:apimodels\\registermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\swaggerfileoperationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:swaggerfileoperationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\models\\monan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:models\\monan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\models\\loaimon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:models\\loaimon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\migrations\\20250302133735_newmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:migrations\\20250302133735_newmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\apimodels\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:apimodels\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\models\\vaitro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:models\\vaitro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\models\\lichsudathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:models\\lichsudathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\models\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:models\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\models\\chitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:models\\chitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\models\\chitietgiohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:models\\chitietgiohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\models\\thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:models\\thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|c:\\users\\os\\onedrive\\m\u00E1y t\u00EDnh\\assignment\\foodstoreapi\\migrations\\20250301143232_updatetongtien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26695DB4-FF27-496C-A611-C3E6017A1D6B}|FoodStoreAPI.csproj|solutionrelative:migrations\\20250301143232_updatetongtien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CapNhatTrangThaiDTO.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\DTO\\CapNhatTrangThaiDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\CapNhatTrangThaiDTO.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\DTO\\CapNhatTrangThaiDTO.cs",
+              "RelativeToolTip": "DTO\\CapNhatTrangThaiDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T05:44:43.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NguoiDungDTO.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\ApiModels\\NguoiDungDTO.cs",
+              "RelativeDocumentMoniker": "ApiModels\\NguoiDungDTO.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\ApiModels\\NguoiDungDTO.cs",
+              "RelativeToolTip": "ApiModels\\NguoiDungDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T14:11:04.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MonAnCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\DTO\\MonAnCreateDto.cs",
+              "RelativeDocumentMoniker": "DTO\\MonAnCreateDto.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\DTO\\MonAnCreateDto.cs",
+              "RelativeToolTip": "DTO\\MonAnCreateDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwBUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T11:53:33.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAEBAAAAAAAAAAAowBkBAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T07:08:02.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoaiMon.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\LoaiMon.cs",
+              "RelativeDocumentMoniker": "Models\\LoaiMon.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\LoaiMon.cs",
+              "RelativeToolTip": "Models\\LoaiMon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T04:31:31.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwCYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-02-26T14:22:59.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAYwFYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-26T14:42:03.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAACQBAAAAAAAAAAAcwDIBAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-26T14:51:18.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T14:52:24.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterModel.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\ApiModels\\RegisterModel.cs",
+              "RelativeDocumentMoniker": "ApiModels\\RegisterModel.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\ApiModels\\RegisterModel.cs",
+              "RelativeToolTip": "ApiModels\\RegisterModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-26T17:07:57.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NguoiDung.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\NguoiDung.cs",
+              "RelativeDocumentMoniker": "Models\\NguoiDung.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\NguoiDung.cs",
+              "RelativeToolTip": "Models\\NguoiDung.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwCIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T05:10:37.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-03T12:47:47.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StaffController.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Controllers\\StaffController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StaffController.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Controllers\\StaffController.cs",
+              "RelativeToolTip": "Controllers\\StaffController.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAqwHMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-26T13:51:05.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SwaggerFileOperationFilter.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\SwaggerFileOperationFilter.cs",
+              "RelativeDocumentMoniker": "SwaggerFileOperationFilter.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\SwaggerFileOperationFilter.cs",
+              "RelativeToolTip": "SwaggerFileOperationFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T11:37:39.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MonAn.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\MonAn.cs",
+              "RelativeDocumentMoniker": "Models\\MonAn.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\MonAn.cs",
+              "RelativeToolTip": "Models\\MonAn.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-26T13:58:38.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250302133735_newMigration.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Migrations\\20250302133735_newMigration.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250302133735_newMigration.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Migrations\\20250302133735_newMigration.cs",
+              "RelativeToolTip": "Migrations\\20250302133735_newMigration.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T13:37:35.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\ApiModels\\LoginModel.cs",
+              "RelativeDocumentMoniker": "ApiModels\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\ApiModels\\LoginModel.cs",
+              "RelativeToolTip": "ApiModels\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T06:52:36.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "VaiTro.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\VaiTro.cs",
+              "RelativeDocumentMoniker": "Models\\VaiTro.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\VaiTro.cs",
+              "RelativeToolTip": "Models\\VaiTro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T05:56:54.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LichSuDatHang.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\LichSuDatHang.cs",
+              "RelativeDocumentMoniker": "Models\\LichSuDatHang.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\LichSuDatHang.cs",
+              "RelativeToolTip": "Models\\LichSuDatHang.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T09:54:10.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\HoaDon.cs",
+              "RelativeDocumentMoniker": "Models\\HoaDon.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\HoaDon.cs",
+              "RelativeToolTip": "Models\\HoaDon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBMAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T04:27:11.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GioHang.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\GioHang.cs",
+              "RelativeDocumentMoniker": "Models\\GioHang.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\GioHang.cs",
+              "RelativeToolTip": "Models\\GioHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T04:23:53.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ChiTietHoaDon.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\ChiTietHoaDon.cs",
+              "RelativeDocumentMoniker": "Models\\ChiTietHoaDon.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\ChiTietHoaDon.cs",
+              "RelativeToolTip": "Models\\ChiTietHoaDon.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAIBJwBoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T04:17:16.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ChiTietGioHang.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\ChiTietGioHang.cs",
+              "RelativeDocumentMoniker": "Models\\ChiTietGioHang.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\ChiTietGioHang.cs",
+              "RelativeToolTip": "Models\\ChiTietGioHang.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBQwBoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-26T14:29:24.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20250301143232_updateTongTien.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Migrations\\20250301143232_updateTongTien.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250301143232_updateTongTien.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Migrations\\20250301143232_updateTongTien.cs",
+              "RelativeToolTip": "Migrations\\20250301143232_updateTongTien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T14:32:33.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\WeatherForecast.cs",
+              "RelativeToolTip": "WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T09:40:21.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-27T05:30:51.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ThongKe.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\ThongKe.cs",
+              "RelativeDocumentMoniker": "Models\\ThongKe.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\M\u00E1y t\u00EDnh\\Assignment\\FoodStoreAPI\\Models\\ThongKe.cs",
+              "RelativeToolTip": "Models\\ThongKe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-28T06:53:21.128Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
